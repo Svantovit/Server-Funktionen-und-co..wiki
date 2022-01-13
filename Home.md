@@ -1,3 +1,3 @@
-# Welcome to the Server-Funktionen-und-co. wiki!
+ Welcome to the Server-Funktionen-und-co. wiki!
 
-![](https://s20.directupload.net/images/220113/vx8kdnoh.png)
+![](https://www.directupload.net/file/d/6427/m3jn88g2_png.htm)
